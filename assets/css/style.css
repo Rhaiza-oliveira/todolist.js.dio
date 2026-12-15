@@ -1,3 +1,11 @@
+:root {
+    --fundo: #F6EFE6;
+    --texto: #2B2522;
+    --escuro: #1F4E5F;
+    --ambar: #E8A04C;
+    --texto-claro: #F1E9DC;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -5,30 +13,32 @@
 }
 
 body {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
 }
 
 header {
-    background-color: lightblue;
+    background-color: var(--escuro);
     margin: 15px;
     padding: 20px;
-    border: solid paleturquoise 2px;
+    border: solid var(--ambar) 2px;
     border-radius: 10px;
     text-align: center;
-    color: darkblue;
-    font-weight: 800;
+    color: var(--texto-claro);
+    font-weight: 700;
     font-size: 24px;
 }
 
 main {
-    background-color: lightblue;
-    min-height: 680px;
+    background-color: #FBF4E8;
+    min-height: 400px;
     margin: 15px;
     padding: 20px;
-    border: solid paleturquoise 2px;
+    border: solid var(--ambar) 2px;
     border-radius: 10px;
     text-align: center;
-    color: darkblue;
+    color: var(--escuro);
 }
 
 main p {
@@ -41,7 +51,7 @@ input {
     width: 380px;
     height: 25px;
     text-align: center;
-    border: solid cadetblue 1px;
+    border: solid var(--escuro) 1px;
     border-radius: 10px;
     font-size: 12px;
     margin-bottom: 10px;
@@ -52,9 +62,9 @@ button {
     border-radius: 15px;
     width: 100px;
     height: 25px;
-    background-color: darkblue;
-    border: solid paleturquoise 1px;
-    color: aliceblue;
+    background-color: var(--escuro);
+    border: solid var(--ambar) 1px;
+    color: var(--texto-claro);
     line-height: 12px;
     cursor: pointer;
 }
@@ -89,14 +99,14 @@ ul li {
 }
 
 footer {
-    background-color: lightblue;
+    background-color: var(--escuro);
     text-align: center;
     height: 78px;
     margin: 15px;
     padding: 20px;
-    border: solid paleturquoise 2px;
+    border: solid var(--ambar) 2px;
     border-radius: 10px;
-    color: darkblue;
+    color: var(--texto-claro);
     font-weight: 600;
 }
 
@@ -105,8 +115,7 @@ footer h4 {
 }
 
 footer a {
-    text-decoration: none;
-    cursor: pointer;
+    color: var(--ambar);
 }
 
 

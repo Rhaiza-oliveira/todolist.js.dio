@@ -22,7 +22,7 @@ function addTask() {
 }
 
 function onEnterKeyPress(event){
-    // debugger;
+    
     if (event.key === "Enter") {
         // Cancel the default action, if needed
         event.preventDefault();
